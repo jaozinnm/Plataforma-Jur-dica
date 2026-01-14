@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cavalcanti • Advocacia & Consultoria</title>
+  <meta name="description" content="Atendimento jurídico com estratégia, clareza e organização. Consultas e suporte em licitações e contratos públicos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Atendimento sigiloso • Recife/PE • Resposta rápida no WhatsApp</span>
+      <a class="topbar-link" href="mailto:contato@cavalcanti.adv.br">contato@cavalcanti.adv.br</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Início">
+        <span class="brand-mark">CA</span>
+        <span class="brand-text">
+          <strong>Cavalcanti</strong>
+          <small>Advocacia & Consultoria</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Menu">
+        <a href="#areas">Áreas</a>
+        <a href="#como">Como atuamos</a>
+        <a href="#beneficios">Diferenciais</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#contato">Contato</a>
+      </nav>
+
+      <button class="icon-btn burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+
+    <!-- DRAWER MOBILE -->
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer-head">
+        <strong>Menu</strong>
+        <button class="icon-btn" id="closeDrawer" aria-label="Fechar">✕</button>
+      </div>
+
+      <a class="drawer-link" href="#areas">Áreas</a>
+      <a class="drawer-link" href="#como">Como atuamos</a>
+      <a class="drawer-link" href="#beneficios">Diferenciais</a>
+      <a class="drawer-link" href="#faq">FAQ</a>
+      <a class="drawer-link" href="#contato">Contato</a>
+
+      <div class="drawer-cta">
+        <a class="btn btn-primary full" target="_blank"
+           href="https://wa.me/558199699995?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.">
+          Agendar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Escritório em Recife • Atendimento consultivo e contencioso</p>
+        <h1>Direito com estratégia, clareza e organização.</h1>
+        <p class="lead">
+          Orientação objetiva, análise documental e condução com previsibilidade.
+          Atendimento sigiloso e comunicação transparente em cada etapa.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" target="_blank"
+             href="https://wa.me/558199699995?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.">
+            Agendar consulta
+          </a>
+          <a class="btn btn-outline" href="#areas">Ver áreas</a>
+        </div>
+
+        <!-- BUSCA (estilo plataforma) -->
+        <div class="search-card" role="search" aria-label="Buscar área">
+          <div class="search-row">
+            <div class="search-field">
+              <label for="q" class="sr-only">O que você precisa?</label>
+              <input id="q" type="text" placeholder="Ex.: licitação, contrato, consumidor, trabalhista..." />
+            </div>
+
+            <div class="search-field">
+              <label for="city" class="sr-only">Cidade</label>
+              <input id="city" type="text" value="Recife/PE" />
+            </div>
+
+            <button class="btn btn-primary" id="searchBtn" type="button">Buscar</button>
+          </div>
+          <p class="search-hint">Sugestões: <button class="chip" data-q="Licitações">Licitações</button> <button class="chip" data-q="Consumidor">Consumidor</button> <button class="chip" data-q="Trabalhista">Trabalhista</button></p>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong>⚖️</strong>
+            <span>Atendimento objetivo</span>
+          </div>
+          <div class="stat">
+            <strong>🔒</strong>
+            <span>Sigilo e ética</span>
+          </div>
+          <div class="stat">
+            <strong>📌</strong>
+            <span>Recife/PE</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <div class="side-card">
+          <h3>Atendimento rápido</h3>
+          <p class="muted">Envie um resumo do caso e receba orientação sobre os próximos passos.</p>
+          <a class="btn btn-outline full" target="_blank"
+             href="https://wa.me/558199699995?text=Ol%C3%A1!%20Quero%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica.%20Meu%20caso%20%C3%A9%3A">
+            Falar no WhatsApp
+          </a>
+        </div>
+
+        <div class="side-card soft">
+          <h3>Horário</h3>
+          <p class="muted">Seg–Sex • 09h–18h</p>
+          <div class="mini-list">
+            <div><span>📍</span><p>Boa Viagem • Recife</p></div>
+            <div><span>✉️</span><p>contato@cavalcanti.adv.br</p></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ÁREAS -->
+  <section class="section" id="areas">
+    <div class="container">
+      <div class="section-head">
+        <h2>Áreas de atuação</h2>
+        <p class="muted">Atuação prática e estratégica. Selecione uma área para iniciar.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Licitações & Contratos Públicos</h3>
+          <p class="muted">Análise de editais, impugnações, recursos, documentação e estratégia.</p>
+          <a class="link" href="#contato">Solicitar suporte →</a>
+        </article>
+
+        <article class="card">
+          <h3>Direito do Consumidor</h3>
+          <p class="muted">Indenizações, cobranças indevidas, vícios de produto e negociações.</p>
+          <a class="link" href="#contato">Quero orientação →</a>
+        </article>
+
+        <article class="card">
+          <h3>Direito Civil</h3>
+          <p class="muted">Contratos, cobranças, responsabilidade civil e demandas do dia a dia.</p>
+          <a class="link" href="#contato">Falar agora →</a>
+        </article>
+
+        <article class="card">
+          <h3>Trabalhista</h3>
+          <p class="muted">Ações, acordos, orientação preventiva e consultoria.</p>
+          <a class="link" href="#contato">Agendar consulta →</a>
+        </article>
+
+        <article class="card">
+          <h3>Empresarial</h3>
+          <p class="muted">Estruturação, contratos, prevenção de litígios e suporte jurídico.</p>
+          <a class="link" href="#contato">Falar sobre consultoria →</a>
+        </article>
+
+        <article class="card">
+          <h3>Administrativo</h3>
+          <p class="muted">Defesas, recursos, processos administrativos e conformidade.</p>
+          <a class="link" href="#contato">Solicitar análise →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO -->
+  <section class="section soft" id="como">
+    <div class="container">
+      <div class="section-head">
+        <h2>Como atuamos</h2>
+        <p class="muted">Fluxo simples para dar clareza e previsibilidade.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step-n">1</span>
+          <div>
+            <h3>Triagem</h3>
+            <p class="muted">Entendemos o caso e objetivos do cliente.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-n">2</span>
+          <div>
+            <h3>Análise documental</h3>
+            <p class="muted">Organização de documentos, riscos e alternativas.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-n">3</span>
+          <div>
+            <h3>Plano de ação</h3>
+            <p class="muted">Estratégia, próximos passos e acompanhamento claro.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="section" id="beneficios">
+    <div class="container">
+      <div class="section-head">
+        <h2>Diferenciais</h2>
+        <p class="muted">O que você pode esperar do atendimento.</p>
+      </div>
+
+      <div class="benefits">
+        <div class="benefit">
+          <strong>📄 Organização</strong>
+          <span class="muted">documentos e prazos</span>
+        </div>
+        <div class="benefit">
+          <strong>🧠 Estratégia</strong>
+          <span class="muted">decisões com base em risco</span>
+        </div>
+        <div class="benefit">
+          <strong>💬 Comunicação</strong>
+          <span class="muted">clareza e updates</span>
+        </div>
+        <div class="benefit">
+          <strong>🔒 Sigilo</strong>
+          <span class="muted">ética e discrição</span>
+        </div>
+      </div>
+
+      <div class="cta">
+        <div>
+          <h3>Precisa de orientação rápida?</h3>
+          <p class="muted">Chame no WhatsApp com um resumo do caso.</p>
+        </div>
+        <a class="btn btn-primary" target="_blank"
+           href="https://wa.me/558199699995?text=Ol%C3%A1!%20Quero%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica.%20Meu%20caso%20%C3%A9%3A">
+          Chamar agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section soft" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Perguntas frequentes</h2>
+        <p class="muted">Clique para abrir.</p>
+      </div>
+
+      <div class="faq">
+        <button class="faq-item" type="button">
+          <span>Como funciona a consulta inicial?</span>
+          <span class="faq-ico">+</span>
+        </button>
+        <div class="faq-body">
+          A consulta serve para entender o caso, analisar documentos iniciais e indicar caminhos possíveis.
+        </div>
+
+        <button class="faq-item" type="button">
+          <span>Atende online?</span>
+          <span class="faq-ico">+</span>
+        </button>
+        <div class="faq-body">
+          Sim. Podemos atender por videochamada e WhatsApp, conforme a necessidade.
+        </div>
+
+        <button class="faq-item" type="button">
+          <span>Quais documentos preciso enviar?</span>
+          <span class="faq-ico">+</span>
+        </button>
+        <div class="faq-body">
+          Depende do caso. Após a triagem, informamos uma lista objetiva do que é necessário.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <h2>Contato</h2>
+        <p class="muted">Retorno rápido. Atendimento sigiloso.</p>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" target="_blank"
+             href="https://wa.me/558199699995?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.">WhatsApp</a>
+          <a class="btn btn-outline" href="mailto:contato@cavalcanti.adv.br">E-mail</a>
+        </div>
+
+        <form class="form" onsubmit="event.preventDefault(); alert('Mensagem enviada (demo).');">
+          <div class="row">
+            <input required type="text" placeholder="Seu nome" />
+            <input required type="tel" placeholder="Telefone" />
+          </div>
+          <input required type="email" placeholder="Seu e-mail" />
+          <textarea required rows="5" placeholder="Descreva brevemente seu caso"></textarea>
+          <button class="btn btn-primary" type="submit">Enviar</button>
+          <p class="muted small">*Demo estática (sem back-end).</p>
+        </form>
+      </div>
+
+      <div class="contact-card">
+        <h2>Endereço</h2>
+        <p class="muted">Boa Viagem • Recife/PE</p>
+        <p class="muted small">Av. Boa Viagem, 5000 - Boa Viagem, Recife - PE, Brasil</p>
+
+        <iframe class="map"
+          src="https://www.google.com/maps?q=Av.%20Boa%20Viagem%2C%205000%20-%20Boa%20Viagem%2C%20Recife%20-%20PE&output=embed"
+          loading="lazy"
+          style="border:0;"
+          allowfullscreen=""
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        <div class="mini">
+          <div><strong>Horário</strong><span class="muted">Seg–Sex • 09h–18h</span></div>
+          <div><strong>Telefone</strong><span class="muted">(81) 99699-9995</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Cavalcanti • Advocacia & Consultoria</span>
+      <a class="link" href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" target="_blank"
+     href="https://wa.me/558199699995?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+     aria-label="WhatsApp">💬</a>
+
+  <script>
+    // ano
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // drawer
+    const burger = document.getElementById("burger");
+    const drawer = document.getElementById("drawer");
+    const closeDrawer = document.getElementById("closeDrawer");
+    const overlay = document.getElementById("drawerOverlay");
+
+    function openDrawer(){
+      drawer.classList.add("open");
+      overlay.classList.add("show");
+      burger.setAttribute("aria-expanded","true");
+      drawer.setAttribute("aria-hidden","false");
+    }
+    function hideDrawer(){
+      drawer.classList.remove("open");
+      overlay.classList.remove("show");
+      burger.setAttribute("aria-expanded","false");
+      drawer.setAttribute("aria-hidden","true");
+    }
+    burger.addEventListener("click", openDrawer);
+    closeDrawer.addEventListener("click", hideDrawer);
+    overlay.addEventListener("click", hideDrawer);
+    drawer.querySelectorAll("a").forEach(a => a.addEventListener("click", hideDrawer));
+
+    // FAQ accordion
+    document.querySelectorAll(".faq-item").forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("active");
+        const ico = btn.querySelector(".faq-ico");
+        if(ico) ico.textContent = btn.classList.contains("active") ? "–" : "+";
+      });
+    });
+
+    // chips de sugestão
+    document.querySelectorAll(".chip").forEach(ch => {
+      ch.addEventListener("click", () => {
+        document.getElementById("q").value = ch.dataset.q || "";
+        document.getElementById("q").focus();
+      });
+    });
+
+    // botão buscar (demo)
+    document.getElementById("searchBtn").addEventListener("click", () => {
+      const q = document.getElementById("q").value.trim();
+      const city = document.getElementById("city").value.trim();
+      alert(`Busca (demo): "${q || "—"}" em "${city || "—"}"`);
+    });
+  </script>
+</body>
+</html>
